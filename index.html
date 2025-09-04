@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>To-Do List</title>
+</head>
+
+<body>
+    <!--Creates a container div with the class "todo-app". 
+    This div will wrap our entire todo application, 
+    allowing us to apply styles specifically to this component. -->
+    <div class="todo-app">
+        <!--Creates a heading element displaying "To-Do List" text along with an icon image. -->
+        <h2>To-Do List <img src="icon.png" alt="To-Do List icon"></h2>
+       <!--creating a text area using div--> 
+       <div class="row">
+            <input type="text" id="input-box" placeholder="Enter your task">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <ul id="list-container">
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
